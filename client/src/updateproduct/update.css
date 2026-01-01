@@ -1,0 +1,105 @@
+.updateProductContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.updateCard {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+
+}
+
+.productName {
+    text-align: center;
+    font-weight: bold;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.image-upload-section {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.preview-box {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    margin: 10px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px dashed #e2e8f0;
+}
+
+.preview-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.upload-overlay {
+    position: absolute;
+    bottom: 0;
+    background: rgba(0,0,0,0.6);
+    width: 100%;
+    padding: 5px 0;
+}
+
+.upload-overlay label {
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+#file-input { display: none; }
+
+.row-inputs {
+    display: flex;
+    gap: 15px;
+}
+
+.inputGroup {
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.inputGroup label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.inputGroup input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #fdfdfd;
+}
+
+.update-btn {
+    width: 100%;
+    padding: 14px;
+    background: #10b981;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.update-btn:hover { background: #059669; }

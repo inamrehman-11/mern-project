@@ -1,0 +1,64 @@
+.main-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar ka main title container */
+.admin-header {
+    padding: 25px 20px; /* Space thoda barha diya professional look ke liye */
+    display: flex;
+    flex-direction: column;
+}
+
+/* AdminPanel text ki styling */
+.admin-header h2 {
+    font-size: 1.5rem;       /* Font size ko chota aur clean rakha hai */
+    font-weight: 700;        /* Zyada bold nahi, thoda sleek look */
+    color: #ffffff;          /* Pure white text */
+    letter-spacing: 0.5px;   /* Words ke darmiyan halka sa gap */
+    margin: 0;
+    padding-bottom: 8px;    /* Text aur line ke darmiyan space */
+    padding-top: 5px;
+}
+
+.sidebar-divider {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.15); /* Thoda transparent white line */
+    margin-bottom: 15px;
+}
+
+/* Sidebar navigation links ke darmiyan spacing */
+.sidebar-links {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* Links ke darmiyan barabar gap */
+}
+
+.sidebar {
+  width: 260px;
+  background-color: #212d44; /* Dark Theme 1a202c*/
+  color: white;
+}
+
+.sidebar a {
+  display: block;
+  color:  #cbd5e0; /* Light Gray */
+  padding: 15px;
+  text-decoration: none;
+  margin-bottom: 10px;
+  margin-left: 5px;
+}
+
+.sidebar a:hover {
+  background: #2b6cb0; /* Blue Hover */
+  border-radius: 5px;
+  color: white;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  background-color: #e5ebef; /* Light Background */
+}

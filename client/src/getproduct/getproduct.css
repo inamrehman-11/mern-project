@@ -1,0 +1,166 @@
+/* --- 1. CARDS STYLING (Wapis pehle jaisa) --- */
+.productGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.productCard {
+    background: #fff;
+    border-radius: 10px; /* Wahi purana rounding */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Wahi purani shadow */
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.productCard:hover {
+    transform: translateY(-5px);
+}
+
+.productCard img { 
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.cardBody {
+    padding: 15px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.cardButtons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.editBtn, .deleteBtn {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    flex: 1; /* Buttons ko barabar width di */
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Edit/Update Button Color */
+.editBtn {
+    background-color: #0bc5ea; 
+    color: white;
+}
+
+/* Delete Button Color */
+.deleteBtn {
+    background-color: #f56565;
+    color: white;
+}
+
+
+/* --- 2. HEADER & NAV --- */
+.product-header-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.create-btn{
+    background-color: #3182ce;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+
+.product-management{
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+
+/* --- 3. TABLE STYLING --- */
+
+
+.table-container {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Segoe UI', sans-serif;
+}
+ 
+.product-table thead {
+    background: #f4f6f8;
+}
+
+.product-table th {
+    text-align: left;
+    padding: 14px;
+    color: #555;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.product-table td{
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    color: #333;
+}
+
+.product-table img{
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #f1f1f1;
+}
+
+.product-table td:nth-child(2){
+    color: #16a34a;
+    font-weight: 600;
+}
+
+
+.actionButtons {
+  display:flex;
+  gap: 10px;
+}
+
+
+.actionButtons .btn {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+}
+
+
+.product-table tbody tr:hover {
+    background: #f4f6f8;
+}
+
+.noProduct{
+    text-align: center;
+}
