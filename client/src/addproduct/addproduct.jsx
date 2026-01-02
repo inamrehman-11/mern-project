@@ -39,7 +39,7 @@ const AddProduct = () => {
         formData.append('quantity', product.quantity);
         formData.append('image', product.image);
 
-        await axios.post("http://localhost:8000/api/create/product", formData) // Backend route check karlein
+        await axios.post(`${process.env.REACT_APP_API_URL}/create/product`, formData) // Backend route check karlein
             .then((response) => {
                 toast.success(response.data.message, { 
                     position: "top-right",

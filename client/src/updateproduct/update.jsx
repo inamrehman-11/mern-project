@@ -18,7 +18,7 @@ const UpdateProduct = () => {
 
     // 1. Purana Data Load Karein
     useEffect(() => {
-        axios.get(`http://localhost:8000/api/product/${id}`)
+        axios.get(`${process.env.REACT_APP_API_URL}/product/${id}`)
             .then((response) => {
                 // Backend se data fields ko mapping karein
                 setProduct({
@@ -28,7 +28,7 @@ const UpdateProduct = () => {
                     image: response.data.image
                 });
                 if (response.data.image) {
-                    setPreview(`http://localhost:8000/images/${response.data.image}`);
+                    setPreview(`${process.env.REACT_APP_API_URL.replace('/api', '')}/images/${response.data.image}`);
                 }
             })
             .catch((error) => console.log(error));
@@ -55,7 +55,7 @@ const UpdateProduct = () => {
             formData.append('image', product.image);
         }
 
-        await axios.put(`http://localhost:8000/api/update/product/${id}`, formData)
+        await axios.put(`${process.env.REACT_APP_API_URL}/update/product/${id}`, formData)
             .then((response) => {
                 toast.success("Product Updated!", { position: "top-right", duration: 4000 });
                 navigate("/");

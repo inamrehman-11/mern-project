@@ -10,7 +10,7 @@ const ProductList = () => {
     useEffect(() => {
         const fetchData = async () => {
             try {
-                const response = await axios.get("http://localhost:8000/api/products"); // Route wahi rakhein jo backend mein hai
+                const response = await axios.get(`${process.env.REACT_APP_API_URL}/products`); // Route wahi rakhein jo backend mein hai
                 setProducts(response.data);
             } catch (error) {
                 console.log("Error fetching products:", error);
@@ -20,7 +20,7 @@ const ProductList = () => {
     }, []);
 
     const deleteProduct = async (productId) => {
-        await axios.delete(`http://localhost:8000/api/delete/product/${productId}`)
+        await axios.delete(`${process.env.REACT_APP_API_URL}/delete/product/${productId}`)
             .then((response) => {
                 setProducts((prev) => prev.filter((p) => p._id !== productId));
                 toast.success(response.data.message, { position: "top-right" });
@@ -51,7 +51,7 @@ const ProductList = () => {
     <div className="productGrid">
             {products.map((product) => (
     <div className="productCard" key={product._id}>
-            <img src={`http://localhost:8000/images/${product.image}`} alt={product.name} />
+            <img src={`${process.env.REACT_APP_API_URL.replace('/api', '')}/images/${product.image}`} alt={product.name} />
 
     <div className="cardBody">
             <h4>{product.name}</h4>
@@ -90,7 +90,7 @@ const ProductList = () => {
                                         <td>${product.price}</td>
                                         <td>{product.quantity}</td>
                                         <td>
-                                            <img src={`http://localhost:8000/images/${product.image}`} alt="img" />
+                                            <img src={`${process.env.REACT_APP_API_URL.replace('/api', '')}/images/${product.image}`} alt="img" />
                             </td>
                             <td className="actionButtons">
                                             <Link to={`/update/${product._id}`} className="btn btn-info">
