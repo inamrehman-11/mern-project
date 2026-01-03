@@ -33,7 +33,7 @@ const ProductList = () => {
     {/* Naya Header/Navbar Section */}
     
     <div className="product-header-nav">
-        <h2 className="product-management">Product Management</h2>
+        <h2 className="product-management">CRUD Operations</h2>
         <Link to="/add" className="create-btn">
             Create a Product <i className="fa-solid fa-plus"></i>
         </Link>
