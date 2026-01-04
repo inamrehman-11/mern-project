@@ -5,7 +5,7 @@ Project Title: "MERN Stack Crud Operations Admin Panel".
 ✨ Features 
 Product Dashboard: 
 
-•All the products are displayed in the form of cards.
+• All the products are displayed in the form of cards.
 
 • Create Product: Add new products with images, price, and quantity.
 
@@ -19,10 +19,10 @@ Product Dashboard:
 
 🛠️ Tech Stack
 
-•Frontend: React.js, CSS3, Axios
+• Frontend: React.js, CSS3, Axios
 
-•Backend: Node.js, Express.js
+• Backend: Node.js, Express.js
 
-•Database: MongoDB Atlas
+• Database: MongoDB Atlas
 
-•Deployment: Netlify (Frontend) & Koyeb (Backend)
+• Deployment: Netlify (Frontend) & Koyeb (Backend)
